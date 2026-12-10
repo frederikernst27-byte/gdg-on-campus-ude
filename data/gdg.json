@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T02:07:34.584Z",
+  "updated_at": "2026-12-10T21:47:25.560Z",
   "chapter": {
     "id": 3426,
     "title": "GDG on Campus University of Duisburg-Essen - Essen, Germany",
@@ -230,7 +230,7 @@
       "id": 135836,
       "title": "DevFest",
       "description_short": "With DevFest, we're hosting our biggest event yet! 🚀",
-      "start_date": "2026-12-17T13:00:42Z",
+      "start_date": "2026-12-17T12:30:00Z",
       "end_date": "2026-12-17T17:00:42Z",
       "timezone": "Europe/Berlin",
       "audience_type": "IN_PERSON",
