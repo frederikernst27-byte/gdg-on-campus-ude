@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-11T13:11:10.695Z",
+  "updated_at": "2026-12-12T09:02:38.252Z",
   "chapter": {
     "id": 3426,
     "title": "GDG on Campus University of Duisburg-Essen - Essen, Germany",
     "url": "https://gdg.community.dev/gdg-on-campus-university-of-duisburg-essen-essen-germany/",
-    "members_count": 186,
+    "members_count": 187,
     "instagram_handle": "gdg_ude",
     "website": "https://tinyurl.com/gdg-link-stack"
   },
@@ -237,8 +237,8 @@
       "is_virtual": false,
       "picture": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,w_500,h_500,g_center/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_bl6Cc9c",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-duisburg-essen-essen-germany-presents-devfest/",
-      "venue_name": "ZIM",
-      "venue_address": "70 Schützenbahn",
+      "venue_name": "Glaspavillon am Uni Campus Essen",
+      "venue_address": "Gladbecker Straße 16",
       "venue_city": "Essen",
       "tags": [
         "Conference",
